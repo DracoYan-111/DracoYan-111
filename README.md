@@ -46,19 +46,19 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C127%20hrs%2014%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C127%20hrs%2037%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-273%20hrs%204%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-273%20hrs%2033%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-7-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-6-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-18.94%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 276.7 kB Used in GitHub's Storage 
+> 📦 276.8 kB Used in GitHub's Storage 
  > 
-> 🏆 975 Contributions in the Year 2026
+> 🏆 977 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -71,19 +71,19 @@
 ```text
 🌞 Morning                3067 commits        ██████░░░░░░░░░░░░░░░░░░░   23.87 % 
 🌆 Daytime                5571 commits        ███████████░░░░░░░░░░░░░░   43.36 % 
-🌃 Evening                3285 commits        ██████░░░░░░░░░░░░░░░░░░░   25.57 % 
+🌃 Evening                3287 commits        ██████░░░░░░░░░░░░░░░░░░░   25.58 % 
 🌙 Night                  924 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.19 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
 Monday                   2703 commits        █████░░░░░░░░░░░░░░░░░░░░   21.04 % 
-Tuesday                  2804 commits        █████░░░░░░░░░░░░░░░░░░░░   21.83 % 
-Wednesday                2926 commits        ██████░░░░░░░░░░░░░░░░░░░   22.78 % 
+Tuesday                  2804 commits        █████░░░░░░░░░░░░░░░░░░░░   21.82 % 
+Wednesday                2926 commits        ██████░░░░░░░░░░░░░░░░░░░   22.77 % 
 Thursday                 2030 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.80 % 
 Friday                   1533 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.93 % 
 Saturday                 457 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 % 
-Sunday                   394 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.07 % 
+Sunday                   396 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.08 % 
 ```
 
 
@@ -93,19 +93,41 @@ Sunday                   394 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Dart                     5 hrs 5 mins        █████████░░░░░░░░░░░░░░░░   34.17 % 
+Other                    4 hrs 28 mins       ███████░░░░░░░░░░░░░░░░░░   29.95 % 
+Go                       2 hrs 39 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.84 % 
+Markdown                 1 hr 5 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.27 % 
+Python                   35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Cursor                   13 hrs 6 mins       ██████████████████████░░░   87.82 % 
+Opencode Cli             1 hr 49 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.18 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Mac                      14 hrs 55 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 14 hrs 55 mins (100.0%)
+
+✍️ 4,484 lines written by AI, 0 lines written by hand (100.0% AI-written)
+
+🔤 15,251,875 Input Tokens, 616,865 Output Tokens
+
+💵 $192.53 Estimated AI Cost This Week
+
+🧠 42 AI Sessions, 135 AI Prompts
+
+GPT                      4,694 lines         █████████████████████████   100.00 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📚 Verbose Prompter — average 1,978 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Solidity** 
@@ -121,7 +143,7 @@ HTML                     2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 13/12/2026 11:15:14 UTC
+ Last Updated on 14/12/2026 12:03:26 UTC
 <!--END_SECTION:waka-->
 
 <!--  2d history skills -->
