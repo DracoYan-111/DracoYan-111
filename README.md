@@ -56,9 +56,9 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 276.8 kB Used in GitHub's Storage 
+> 📦 276.9 kB Used in GitHub's Storage 
  > 
-> 🏆 983 Contributions in the Year 2026
+> 🏆 985 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -69,8 +69,8 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                3067 commits        ██████░░░░░░░░░░░░░░░░░░░   23.86 % 
-🌆 Daytime                5571 commits        ███████████░░░░░░░░░░░░░░   43.34 % 
+🌞 Morning                3067 commits        ██████░░░░░░░░░░░░░░░░░░░   23.85 % 
+🌆 Daytime                5573 commits        ███████████░░░░░░░░░░░░░░   43.35 % 
 🌃 Evening                3291 commits        ██████░░░░░░░░░░░░░░░░░░░   25.60 % 
 🌙 Night                  926 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.20 % 
 ```
@@ -80,9 +80,9 @@
 Monday                   2705 commits        █████░░░░░░░░░░░░░░░░░░░░   21.04 % 
 Tuesday                  2804 commits        █████░░░░░░░░░░░░░░░░░░░░   21.81 % 
 Wednesday                2930 commits        ██████░░░░░░░░░░░░░░░░░░░   22.79 % 
-Thursday                 2030 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.79 % 
-Friday                   1533 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.93 % 
-Saturday                 457 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 % 
+Thursday                 2032 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.80 % 
+Friday                   1533 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.92 % 
+Saturday                 457 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.55 % 
 Sunday                   396 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.08 % 
 ```
 
@@ -93,40 +93,40 @@ Sunday                   396 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Dart                     5 hrs 5 mins        ████████████░░░░░░░░░░░░░   48.43 % 
-Go                       2 hrs 31 mins       ██████░░░░░░░░░░░░░░░░░░░   23.95 % 
-Markdown                 1 hr 5 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.31 % 
-Python                   35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.63 % 
-Other                    27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.30 % 
+Dart                     2 hrs 54 mins       ███████████░░░░░░░░░░░░░░   42.20 % 
+Go                       2 hrs 7 mins        ████████░░░░░░░░░░░░░░░░░   30.73 % 
+Markdown                 1 hr 5 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.72 % 
+Other                    17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.27 % 
+SQL                      10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
 
 🔥 Editors: 
-Cursor                   10 hrs 19 mins      █████████████████████████   98.06 % 
-Opencode Cli             12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.94 % 
+Cursor                   6 hrs 52 mins       █████████████████████████   99.66 % 
+Opencode Cli             1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
 
 💻 Operating System: 
-Mac                      10 hrs 31 mins      █████████████████████████   100.00 % 
+Mac                      6 hrs 54 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 10 hrs 31 mins (100.0%)
+⏱ AI Coding Time: 6 hrs 54 mins (100.0%)
 
-✍️ 4,398 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 3,303 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 11,326,075 Input Tokens, 579,683 Output Tokens
+🔤 7,880,141 Input Tokens, 441,016 Output Tokens
 
-💵 $175.38 Estimated AI Cost This Week
+💵 $115.03 Estimated AI Cost This Week
 
-🧠 19 AI Sessions, 65 AI Prompts
+🧠 8 AI Sessions, 42 AI Prompts
 
-GPT                      4,608 lines         █████████████████████████   100.00 % 
+GPT                      3,481 lines         █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 1,853 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
+📚 Verbose Prompter — average 2,055 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -143,7 +143,7 @@ HTML                     2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026 04:19:52 UTC
+ Last Updated on 18/12/2026 03:41:20 UTC
 <!--END_SECTION:waka-->
 
 <!--  2d history skills -->
