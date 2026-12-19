@@ -58,7 +58,7 @@
 
 > 📦 276.9 kB Used in GitHub's Storage 
  > 
-> 🏆 985 Contributions in the Year 2026
+> 🏆 987 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -70,8 +70,8 @@
 
 ```text
 🌞 Morning                3067 commits        ██████░░░░░░░░░░░░░░░░░░░   23.85 % 
-🌆 Daytime                5573 commits        ███████████░░░░░░░░░░░░░░   43.35 % 
-🌃 Evening                3291 commits        ██████░░░░░░░░░░░░░░░░░░░   25.60 % 
+🌆 Daytime                5575 commits        ███████████░░░░░░░░░░░░░░   43.35 % 
+🌃 Evening                3291 commits        ██████░░░░░░░░░░░░░░░░░░░   25.59 % 
 🌙 Night                  926 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.20 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
@@ -81,7 +81,7 @@ Monday                   2705 commits        █████░░░░░░�
 Tuesday                  2804 commits        █████░░░░░░░░░░░░░░░░░░░░   21.81 % 
 Wednesday                2930 commits        ██████░░░░░░░░░░░░░░░░░░░   22.79 % 
 Thursday                 2032 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.80 % 
-Friday                   1533 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.92 % 
+Friday                   1535 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.94 % 
 Saturday                 457 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.55 % 
 Sunday                   396 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.08 % 
 ```
@@ -93,41 +93,38 @@ Sunday                   396 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Dart                     2 hrs 54 mins       ███████████░░░░░░░░░░░░░░   42.20 % 
-Go                       2 hrs 7 mins        ████████░░░░░░░░░░░░░░░░░   30.73 % 
-Markdown                 1 hr 5 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.72 % 
-Other                    17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.27 % 
-SQL                      10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.46 % 
+Markdown                 22 mins             ██████████████████░░░░░░░   71.53 % 
+Other                    9 mins              ███████░░░░░░░░░░░░░░░░░░   28.47 % 
 
 🔥 Editors: 
-Cursor                   6 hrs 52 mins       █████████████████████████   99.66 % 
-Opencode Cli             1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
+Cursor                   30 mins             ████████████████████████░   95.55 % 
+Opencode Cli             1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   04.45 % 
 
 💻 Operating System: 
-Mac                      6 hrs 54 mins       █████████████████████████   100.00 % 
+Mac                      31 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 54 mins (100.0%)
+⏱ AI Coding Time: 31 mins (100.0%)
 
-✍️ 3,303 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 7,880,141 Input Tokens, 441,016 Output Tokens
+🔤 1,099,361 Input Tokens, 32,639 Output Tokens
 
-💵 $115.03 Estimated AI Cost This Week
+💵 $3.59 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 42 AI Prompts
+🧠 5 AI Sessions, 14 AI Prompts
 
-GPT                      3,481 lines         █████████████████████████   100.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 2,055 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📚 Verbose Prompter — average 5,958 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Solidity** 
@@ -143,7 +140,7 @@ HTML                     2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 03:41:20 UTC
+ Last Updated on 19/12/2026 03:37:27 UTC
 <!--END_SECTION:waka-->
 
 <!--  2d history skills -->
